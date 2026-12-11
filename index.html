@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExpenseTracker</title>
+<meta name="description" content="ExpenseTracker: internetsiz, hesapsız, reklamsız harcama takibi. Offline expense tracker with no account and no ads.">
+<style>
+  :root { color-scheme: light dark; --bg:#F7F7F8; --card:#FFFFFF; --text:#111827; --muted:#6B7280; --border:#E5E7EB; --primary:#0F766E; --on-primary:#FFFFFF; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0B0F14; --card:#151B23; --text:#F3F4F6; --muted:#9CA3AF; --border:#273140; --primary:#2DD4BF; --on-primary:#0B0F14; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { max-width:760px; margin:0 auto; padding:32px 20px 8px; }
+  header h1 { margin:0 0 2px; font-size:1.6rem; line-height:1.2; }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand svg { flex:none; }
+  nav { display:flex; gap:12px; margin-top:12px; flex-wrap:wrap; }
+  nav a { color:var(--primary); font-weight:600; text-decoration:none; padding:6px 14px; border:1px solid var(--border); border-radius:999px; background:var(--card); }
+  main { max-width:760px; margin:0 auto; padding:8px 20px 48px; }
+  section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:8px 24px 20px; margin-top:20px; }
+  section > h1 { font-size:1.25rem; margin:16px 0 8px; }
+  h2 { font-size:1.05rem; margin:24px 0 4px; }
+  p, li { color:var(--text); }
+  ul, ol { padding-left:1.25rem; }
+  a { color:var(--primary); }
+  code { font-size:.9em; overflow-wrap:anywhere; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding-bottom:32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="56" height="56" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14968B"/><stop offset="1" stop-color="#0A524D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230.4" fill="url(#bg)"/>
+  <rect x="282.6" y="248.2" width="401.4" height="229.4" rx="45.9" fill="#F59E0B"/>
+  <rect x="225.3" y="362.9" width="573.4" height="389.9" rx="74.5" fill="#FFFFFF"/>
+  <rect x="580.8" y="489.1" width="263.8" height="149.1" rx="74.5" fill="#0A524D"/>
+  <circle cx="712.7" cy="560.7" r="28.7" fill="#F59E0B"/>
+</svg><div>
+  <h1>ExpenseTracker</h1>
+  <div style="color:var(--muted)">Standalone Lab</div>
+  </div></div>
+  <nav><a href="#tr" hreflang="tr">Türkçe</a><a href="#en" hreflang="en">English</a></nav>
+</header>
+<main>
+<section id="tr" lang="tr">
+<p>Harcamalarını saniyeler içinde kaydet. ExpenseTracker internete bağlanmaz, hesap istemez, reklam ve izleme içermez; verilerin yalnızca telefonunda, şifreli olarak durur.</p>
+<h2><a href="apk/">Android APK'yı indir</a></h2>
+<p>Kurulum, güncelleme ve Pro lisans kodu.</p>
+<h2><a href="privacy/">Gizlilik Politikası</a></h2>
+<p>Uygulama hiçbir kişisel veri toplamaz.</p>
+</section>
+<section id="en" lang="en">
+<p>Log your spending in seconds. ExpenseTracker never connects to the internet, needs no account, and has no ads or tracking; your data stays on your phone, encrypted.</p>
+<h2><a href="apk/">Download the Android APK</a></h2>
+<p>Installing, updating and Pro license codes.</p>
+<h2><a href="privacy/">Privacy Policy</a></h2>
+<p>The app collects no personal data.</p>
+</section>
+</main>
+<footer>© Standalone Lab</footer>
+</body>
+</html>

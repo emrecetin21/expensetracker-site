@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExpenseTracker — Gizlilik Politikası / Privacy Policy</title>
+<meta name="description" content="ExpenseTracker hiçbir kişisel veri toplamaz. ExpenseTracker collects no personal data.">
+<style>
+  :root { color-scheme: light dark; --bg:#F7F7F8; --card:#FFFFFF; --text:#111827; --muted:#6B7280; --border:#E5E7EB; --primary:#0F766E; --on-primary:#FFFFFF; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0B0F14; --card:#151B23; --text:#F3F4F6; --muted:#9CA3AF; --border:#273140; --primary:#2DD4BF; --on-primary:#0B0F14; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { max-width:760px; margin:0 auto; padding:32px 20px 8px; }
+  header h1 { margin:0 0 2px; font-size:1.6rem; line-height:1.2; }
+  .brand { display:flex; align-items:center; gap:14px; }
+  .brand svg { flex:none; }
+  nav { display:flex; gap:12px; margin-top:12px; flex-wrap:wrap; }
+  nav a { color:var(--primary); font-weight:600; text-decoration:none; padding:6px 14px; border:1px solid var(--border); border-radius:999px; background:var(--card); }
+  main { max-width:760px; margin:0 auto; padding:8px 20px 48px; }
+  section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:8px 24px 20px; margin-top:20px; }
+  section > h1 { font-size:1.25rem; margin:16px 0 8px; }
+  h2 { font-size:1.05rem; margin:24px 0 4px; }
+  p, li { color:var(--text); }
+  ul, ol { padding-left:1.25rem; }
+  a { color:var(--primary); }
+  code { font-size:.9em; overflow-wrap:anywhere; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding-bottom:32px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="56" height="56" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14968B"/><stop offset="1" stop-color="#0A524D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230.4" fill="url(#bg)"/>
+  <rect x="282.6" y="248.2" width="401.4" height="229.4" rx="45.9" fill="#F59E0B"/>
+  <rect x="225.3" y="362.9" width="573.4" height="389.9" rx="74.5" fill="#FFFFFF"/>
+  <rect x="580.8" y="489.1" width="263.8" height="149.1" rx="74.5" fill="#0A524D"/>
+  <circle cx="712.7" cy="560.7" r="28.7" fill="#F59E0B"/>
+</svg><div>
+  <h1>ExpenseTracker</h1>
+  <div style="color:var(--muted)">Gizlilik Politikası · Privacy Policy</div>
+  </div></div>
+  <nav><a href="#tr" hreflang="tr">Türkçe</a><a href="#en" hreflang="en">English</a></nav>
+</header>
+<main>
+<section id="tr" lang="tr">
+<h1>Gizlilik Politikası</h1>
+<p><strong>Yürürlük tarihi:</strong> 12.12.2026</p>
+<p><strong>Geliştirici:</strong> Standalone Lab · <a href="mailto:tezkerecioglu@gmail.com">tezkerecioglu@gmail.com</a></p>
+<h2>Kısaca</h2>
+<p>ExpenseTracker hiçbir kişisel veri toplamaz, göndermez ve paylaşmaz. Uygulama internete bağlanmaz. Android sürümünde internet izni bile yoktur. Girdiğin her şey yalnızca senin cihazında kalır.</p>
+<h2>Cihazında saklanan veriler</h2>
+<ul><li><strong>Kayıtlar:</strong> tutar, para birimi, tür (gider/gelir), ödeme yöntemi, kategori, isteğe bağlı not ve tarih.</li><li><strong>Kategoriler ve ayarlar:</strong> kendi eklediğin kategoriler, tema, dil, varsayılan para birimi gibi tercihler.</li><li><strong>Kilit bilgisi:</strong> PIN'in kendisi saklanmaz. Yalnızca tuzlu ve yavaş bir özeti (PBKDF2) cihazın güvenli deposunda (Android Keystore / iOS Keychain) tutulur.</li><li><strong>Lisans/promosyon kodu:</strong> Pro için girdiğin kod cihazda, internetsiz doğrulanır ve güvenli depoda saklanır. Kod kişisel bilgi içermez.</li></ul>
+<p>Veritabanı 256 bit rastgele bir anahtarla şifrelenir (SQLCipher). Anahtar cihazın güvenli deposunda, yalnızca bu cihaza bağlı olarak tutulur ve cihazdan çıkmaz.</p>
+<h2>Biyometri</h2>
+<p>Parmak izi veya yüz tanıma kullanırsan doğrulamayı işletim sistemi yapar. Uygulama biyometrik verine hiçbir zaman erişmez; yalnızca "doğrulandı / doğrulanmadı" yanıtını alır.</p>
+<h2>Senin başlattığın dışa aktarımlar</h2>
+<p>JSON yedek, parola korumalı yedek ve CSV rapor yalnızca sen istediğinde oluşturulur. Dosya, sistemin paylaşım ekranında seçtiğin yere (ör. bir dosya uygulaması ya da bulut hesabın) gider. O andan sonra dosya, seçtiğin hizmetin kurallarına tabidir.</p>
+<ul><li><strong>Düz JSON yedek ve CSV şifresizdir.</strong> Bunları güvendiğin bir yerde sakla.</li><li><strong>Parola korumalı yedek</strong> AES-256-GCM ile şifrelenir. Parola hiçbir yerde saklanmaz ve kurtarılamaz.</li></ul>
+<h2>Ana ekran widget'ları</h2>
+<p>Widget'lar, uygulamanın kendi depolama alanına yazdığı küçük bir özeti gösterir. Uygulama kilidi ya da "tutarları gizle" açıksa bu özete tutar yazılmaz. Widget'lar kilit ekranına yerleştirilemez.</p>
+<h2>Cihaz yedekleri</h2>
+<p>Android'de sistem yedeği kapalıdır: verilerin Google yedeğine girmez. iOS cihaz yedeklerine şifreli veritabanı dosyası girebilir. Ancak anahtarı yalnızca bu cihaza bağlı olduğundan, yedek başka bir cihazda açılamaz. Cihaz değiştirirken uygulamanın kendi yedeğini kullan.</p>
+<h2>Toplanmayan ve paylaşılmayan veriler</h2>
+<p>Analitik, çökme raporu, reklam, reklam kimliği, konum ve kişiler yoktur. Herhangi bir sunucuya bağlantı kurulmaz. Üçüncü taraflarla hiçbir veri paylaşılmaz.</p>
+<h2>Satın alma</h2>
+<p>Pro lisansı uygulama dışında satılır (satış sitesi veya mağaza). Ödeme bilgilerin satış platformunun kendi gizlilik politikasına tabidir; uygulamaya hiçbir ödeme bilgisi ulaşmaz.</p>
+<h2>Verilerini silme</h2>
+<p>Kayıtları uygulama içinden silebilirsin. Uygulamayı kaldırdığında cihazdaki tüm veriler ve anahtarlar silinir. Sunucuda tutulan bir veri olmadığından silinmesini isteyeceğin bir hesap da yoktur.</p>
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir ve hiç kimseden veri toplamaz.</p>
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncel metin bu adreste, yeni yürürlük tarihiyle yayımlanır.</p>
+<h2>İletişim</h2>
+<p><a href="mailto:tezkerecioglu@gmail.com">tezkerecioglu@gmail.com</a></p>
+</section>
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p><strong>Effective date:</strong> 2026-12-12</p>
+<p><strong>Developer:</strong> Standalone Lab · <a href="mailto:tezkerecioglu@gmail.com">tezkerecioglu@gmail.com</a></p>
+<h2>In short</h2>
+<p>ExpenseTracker does not collect, transmit or share any personal data. The app never connects to the internet; the Android build does not even request the internet permission. Everything you enter stays on your device.</p>
+<h2>Data stored on your device</h2>
+<ul><li><strong>Entries:</strong> amount, currency, type (expense/income), payment method, category, optional note and date.</li><li><strong>Categories and settings:</strong> your custom categories and preferences such as theme, language and default currency.</li><li><strong>Lock data:</strong> your PIN is never stored. Only a salted, slow hash of it (PBKDF2) is kept in the device's secure storage (Android Keystore / iOS Keychain).</li><li><strong>License/promo code:</strong> a Pro code is verified offline on the device and kept in secure storage. It contains no personal information.</li></ul>
+<p>The database is encrypted (SQLCipher) with a random 256-bit key. The key is kept in the device's secure storage, bound to this device, and never leaves it.</p>
+<h2>Biometrics</h2>
+<p>If you use fingerprint or face unlock, the operating system performs the check. The app never has access to your biometric data; it only receives a success or failure result.</p>
+<h2>Exports you start</h2>
+<p>A JSON backup, password-protected backup or CSV report is created only when you ask for one. The file goes wherever you choose in the system share sheet, such as a files app or your cloud account. From then on, the file is subject to that service's terms.</p>
+<ul><li><strong>Plain JSON backups and CSV files are not encrypted.</strong> Keep them somewhere you trust.</li><li><strong>Password-protected backups</strong> are encrypted with AES-256-GCM. The password is never stored and cannot be recovered.</li></ul>
+<h2>Home screen widgets</h2>
+<p>Widgets show a small summary that the app writes to its own storage. If the app lock or "hide amounts" is on, no amounts are written to that summary. Widgets cannot be placed on the lock screen.</p>
+<h2>Device backups</h2>
+<p>On Android, system backup is disabled, so your data is not included in Google backups. On iOS, device backups may include the encrypted database file. Its key is bound to this device, so the backup cannot be opened on another device. Use the app's own backup when you switch devices.</p>
+<h2>Data not collected or shared</h2>
+<p>There is no analytics, crash reporting, advertising, advertising ID, location or contacts access. The app contacts no servers and shares no data with third parties.</p>
+<h2>Purchases</h2>
+<p>Pro licenses are sold outside the app, on a sales website or the app store. Your payment details are handled under that platform's own privacy policy; no payment information reaches the app.</p>
+<h2>Deleting your data</h2>
+<p>You can delete entries inside the app. Uninstalling the app removes all of its data and keys from the device. No data is kept on any server, so there is no account to delete.</p>
+<h2>Children</h2>
+<p>The app is not directed at children and collects no data from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the updated text will be published at this address with a new effective date.</p>
+<h2>Contact</h2>
+<p><a href="mailto:tezkerecioglu@gmail.com">tezkerecioglu@gmail.com</a></p>
+</section>
+</main>
+<footer>© Standalone Lab</footer>
+</body>
+</html>
